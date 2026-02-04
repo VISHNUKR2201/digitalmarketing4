@@ -1,0 +1,13 @@
+{
+  "name": "stackly-digital-website",
+  "version": "1.0.0",
+  "description": "Stackly Digital Growth Agency Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --open --port=3000",
+    "dev": "npx live-server --open --port=3000 --watch=."
+  },
+  "keywords": ["website", "digital-agency"],
+  "author": "",
+  "license": "ISC"
+}
